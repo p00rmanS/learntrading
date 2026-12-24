@@ -78,6 +78,83 @@ export function initReader() {
     try { localStorage.setItem(STORE, String(current)); } catch (e) {}
   }
 
+  // "Section 17" in lesson text becomes a link to that lesson, with a way back.
+  // Numbers that aren't lessons (tax code "Section 1256") are left as text.
+  const lessonByNumber = new Map();
+  pages.forEach((p, i) => {
+    p.querySelectorAll('section[id]').forEach((s) => {
+      const n = parseInt(s.querySelector('.section-head .num')?.textContent, 10);
+      if (n) lessonByNumber.set(n, { index: i, id: s.id });
+    });
+  });
+
+  function xrefLink(text, target) {
+    const a = document.createElement('a');
+    a.className = 'xref';
+    a.href = '#' + target.id;
+    a.dataset.page = target.index;
+    a.textContent = text;
+    return a;
+  }
+
+  function linkSectionRefs(root) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) {
+      const node = walker.currentNode;
+      if (/Sections? \d/.test(node.nodeValue) && !node.parentElement.closest('a, button, label, h2, svg')) nodes.push(node);
+    }
+    nodes.forEach((node) => {
+      const text = node.nodeValue;
+      const frag = document.createDocumentFragment();
+      let last = 0;
+      for (const m of text.matchAll(/Sections \d+(?:(?:,? and |, )\d+)*|Section \d+/g)) {
+        const numbers = [...m[0].matchAll(/\d+/g)];
+        if (!lessonByNumber.has(Number(numbers[0][0]))) continue;
+        numbers.forEach((num, k) => {
+          const target = lessonByNumber.get(Number(num[0]));
+          if (!target) return;
+          const end = m.index + num.index + num[0].length;
+          // the first link includes the word "Section" so it's an easier tap target
+          const start = k === 0 ? m.index : m.index + num.index;
+          frag.append(text.slice(last, start), xrefLink(text.slice(start, end), target));
+          last = end;
+        });
+      }
+      if (!last) return;
+      frag.append(text.slice(last));
+      node.replaceWith(frag);
+    });
+  }
+  pages.forEach((p) => linkSectionRefs(p));
+
+  const backBtn = document.createElement('button');
+  backBtn.type = 'button';
+  backBtn.className = 'xref-back';
+  backBtn.hidden = true;
+  viewport.append(backBtn);
+  const history = [];
+
+  function updateBackButton() {
+    backBtn.hidden = history.length === 0;
+    if (history.length) backBtn.textContent = '\u2190 Back to ' + labelFor(history[history.length - 1].page).split(' / ')[0];
+  }
+  viewport.addEventListener('click', (e) => {
+    const a = e.target.closest('a.xref');
+    if (!a) return;
+    e.preventDefault();
+    history.push({ page: current, scroll: pages[current].scrollTop });
+    showPage(Number(a.dataset.page));
+    updateBackButton();
+  });
+  backBtn.addEventListener('click', () => {
+    const from = history.pop();
+    if (!from) return;
+    showPage(from.page);
+    pages[current].scrollTop = from.scroll;
+    updateBackButton();
+  });
+
   function next() { showPage(current + 1); dismissHint(); }
   function prev() { showPage(current - 1); dismissHint(); }
 
