@@ -605,3 +605,13 @@ footer{
 :focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
 @media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important;}}
 }
+
+/* "Section 17" links inside lessons, and the button that brings you back */
+a.xref{text-decoration:underline; text-decoration-style:dotted; text-underline-offset:3px;}
+a.xref:hover{text-decoration-style:solid;}
+.xref-back{
+  position:absolute; left:50%; bottom:14px; transform:translateX(-50%); z-index:6;
+  font:600 13px "IBM Plex Mono", monospace; white-space:nowrap; cursor:pointer;
+  background:var(--ink); color:var(--paper); border:0; border-radius:999px; padding:10px 16px;
+}
+.xref-back[hidden]{display:none;}

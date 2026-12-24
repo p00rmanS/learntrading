@@ -1456,11 +1456,11 @@ FRI  08:30 ET   Non-Farm Payrolls (NFP) ...... HIGH impact<br>
           <label><input type="radio" name="q15" value="d"> Slippage</label>
         </div>
         <div class="quiz-q" data-answer="b">
-          <p class="qtext">16. The Pattern Day Trader (PDT) rule restricts:</p>
-          <label><input type="radio" name="q16" value="a"> Any futures account under $25,000</label>
-          <label><input type="radio" name="q16" value="b"> A US margin stock account under $25,000 to 3 day-trades per rolling 5 business days</label>
-          <label><input type="radio" name="q16" value="c"> All forex accounts, regardless of size</label>
-          <label><input type="radio" name="q16" value="d"> Demo accounts only</label>
+          <p class="qtext">16. Under the US rules that replaced the $25,000 Pattern Day Trader minimum, a broker mainly checks:</p>
+          <label><input type="radio" name="q16" value="a"> How many day trades you made this week</label>
+          <label><input type="radio" name="q16" value="b"> Whether a margin account fell short of the margin its positions required during the day</label>
+          <label><input type="radio" name="q16" value="c"> Whether the account holds at least $25,000</label>
+          <label><input type="radio" name="q16" value="d"> Whether your day trades were profitable</label>
         </div>
         <div class="quiz-q" data-answer="b">
           <p class="qtext">17. "Portfolio heat" refers to:</p>
@@ -1924,7 +1924,7 @@ FRI  08:30 ET   Non-Farm Payrolls (NFP) ...... HIGH impact<br>
 
       <p>Stocks trade on centralized exchanges (NYSE, Nasdaq) during a <b>regular session</b> (9:30am&ndash;4:00pm ET), bracketed by thinner <b>pre-market</b> and <b>after-hours</b> windows where far fewer participants means wider spreads (Section 20) and choppier moves. Stocks carry their own recurring volatility events beyond the general news calendar (Section 23): <b>earnings reports</b>, released quarterly and often causing the single biggest move of a stock's quarter; <b>dividends</b>, which cause a small, predictable gap down on the ex-dividend date roughly equal to the payout; and <b>stock splits</b>, which change the share count and price without changing the company's actual value.</p>
 
-      <p>One US-specific rule with no equivalent in futures or forex: the <b>Pattern Day Trader (PDT) rule</b>. An account under $25,000 in a margin account is restricted to three day-trades per rolling five-business-day period &mdash; a hard constraint worth knowing before funding a small stock account for active trading.</p>
+      <p>One US-specific point: day trading a stock <b>margin</b> account has its own rules. The well-known $25,000 <b>Pattern Day Trader</b> minimum was replaced in 2026 by intraday margin checks, though some brokers may apply the old rule until October 2027 (Section 57).</p>
 
       <figure>
         <svg viewBox="0 0 640 200" role="img" aria-label="A trading-day timeline showing thin volume bars during pre-market, a tall block of volume during the 9:30 to 4:00 regular session, and thin volume again during after-hours." >
@@ -1941,8 +1941,8 @@ FRI  08:30 ET   Non-Farm Payrolls (NFP) ...... HIGH impact<br>
 
       <div class="simple">
         <div class="lbl">Explain it like I'm 5</div>
-        <p>The stock market is like a store with official opening hours, plus a side door open a bit earlier and later for early or late shoppers. Fewer staff and shoppers use that side door, so prices can swing more per purchase. The PDT rule is like a library card that only lets you borrow three books in any five-day stretch unless you keep a bigger deposit on file &mdash; and that rule only applies to this particular library, not the bookstore next door.</p>
-        <div class="tl"><b>Sa Tagalog:</b> Ang stock market ay parang tindahan na may opisyal na oras ng pagbukas, may side door na bukas nang mas maaga o mas huli para sa unang o huling mamimili. Konti lang ang tauhan at customer doon, kaya mas malaki ang galaw ng presyo kada bili. Ang PDT rule ay parang library card na tatlong libro lang ang pwedeng hiramin sa loob ng limang araw maliban kung mas malaki ang deposito mo &mdash; at ang tuntuning ito ay sa librong ito lang, wala nito ang tindahan sa kabila.</div>
+        <p>The stock market is like a store with official opening hours, plus a side door open a bit earlier and later for early or late shoppers. Fewer staff and shoppers use that side door, so prices can swing more per purchase.</p>
+        <div class="tl"><b>Sa Tagalog:</b> Ang stock market ay parang tindahan na may opisyal na oras ng pagbukas, may side door na bukas nang mas maaga o mas huli para sa unang o huling mamimili. Konti lang ang tauhan at customer doon, kaya mas malaki ang galaw ng presyo kada bili.</div>
       </div>
 
       <div class="note"><b>Field note</b>An earnings report is the stock equivalent of Section 23's news events, except it's scheduled quarterly for every single stock you might hold &mdash; check the date before assuming a quiet chart will stay quiet.</div>
@@ -2000,7 +2000,7 @@ FRI  08:30 ET   Non-Farm Payrolls (NFP) ...... HIGH impact<br>
           <tbody>
             <tr><td>Hours</td><td class="mono">Nearly 24hr, closed weekends</td><td class="mono">9:30&ndash;4:00 ET + extended</td><td class="mono">~24hr, Sun 5pm&ndash;Fri 5pm ET</td></tr>
             <tr><td>Venue</td><td>Centralized exchange (CME)</td><td>Centralized exchange</td><td>Over-the-counter, no exchange</td></tr>
-            <tr><td>Unique constraint</td><td>Price limits (Section 42)</td><td>PDT rule (Section 57)</td><td>Broker-dependent quotes/spreads</td></tr>
+            <tr><td>Unique constraint</td><td>Price limits (Section 42)</td><td>Day-trading margin rules (Section 57)</td><td>Broker-dependent quotes/spreads</td></tr>
             <tr><td>US tax treatment</td><td>Section 1256, 60/40</td><td>Standard capital gains</td><td>Varies (often Section 988 or 1256 election)</td></tr>
           </tbody>
         </table>
@@ -2272,21 +2272,27 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
       </div>
     </div>
 
-    <div class="page" data-page="58" data-title="Pattern Day Trader Rule">
+    <div class="page" data-page="58" data-title="Day Trading Margin Rules">
       <div class="page-inner">
         <section id="pdt">
-      <div class="section-head"><span class="num">57</span><h2>The Pattern Day Trader (PDT) Rule</h2><label class="mark-read"><input type="checkbox" class="progress-check" data-section="pdt"><span>mark read</span></label></div>
-      <p class="deck">In the US, a stock account under $25,000 can get flagged and frozen for trading too actively &mdash; a rule that doesn't exist for the futures account this notebook started on.</p>
+      <div class="section-head"><span class="num">57</span><h2>Day Trading on Margin (and the Old PDT Rule)</h2><label class="mark-read"><input type="checkbox" class="progress-check" data-section="pdt"><span>mark read</span></label></div>
+      <p class="deck">The US $25,000 day-trading minimum was replaced on June 4, 2026. You&rsquo;ll still see it quoted everywhere, and your broker may still be applying it, so know both.</p>
 
-      <p>FINRA's <b>Pattern Day Trader</b> rule applies to margin accounts trading US stocks: execute 4 or more day trades (opening and closing the same position within one day) within any 5 rolling business days, and if those trades are more than 6% of your total activity in that window, the account gets flagged as PDT &mdash; which then requires at least <b>$25,000</b> in equity to keep day trading, or the account gets restricted from day trading entirely. This doesn't apply to futures accounts like the CME BTC1! chart this notebook started on, or to cash accounts that skip margin (though cash accounts carry their own settlement-timing restrictions instead). A small stock account has to either trade less often, accept a cash account's limitations, or trade an instrument that doesn't carry this restriction at all.</p>
+      <p><b>The old rule.</b> In a US stock margin account, 4 or more day trades within 5 business days (and more than 6% of your trades in that window) got the account flagged as a <b>Pattern Day Trader</b>. A flagged account needed at least $25,000 in equity to keep day trading.</p>
+
+      <p><b>The new rule.</b> FINRA removed the label, the trade count and the $25,000 minimum. In their place, brokers check whether a margin account went into an <b>intraday margin deficit</b>: at some point in the day, its equity was below the margin its positions required. You are expected to cover a deficit as quickly as possible. Make a habit of not doing so, leave one unpaid for five business days, and the broker must stop you from adding to borrowed or short positions for 90 days, or until it is covered. Very small deficits (up to 5% of equity or $1,000, whichever is less) don&rsquo;t count toward that habit.</p>
+
+      <p><b>What to check before trading.</b> Brokers have until October 20, 2027 to switch over, and they can set stricter rules than FINRA&rsquo;s, so ask yours which version applies to your account today. The ordinary margin requirements have not changed, including FINRA&rsquo;s $2,000 minimum to borrow at all. Cash accounts still have their settlement limits (Section 147), and futures accounts were never covered by either version.</p>
+
+      <p>Source: <a href="https://www.finra.org/rules-guidance/notices/26-10" target="_blank" rel="noopener">FINRA Regulatory Notice 26-10</a>.</p>
 
       <div class="simple">
         <div class="lbl">Explain it like I'm 5</div>
-        <p>It's like a library that lets you borrow books freely, but if you check out and return more than 3 books the same day, too many times in a week, they start requiring a bigger deposit before letting you keep doing that &mdash; a rule that only applies to that one library's system, not a different library across town with different rules.</p>
-        <div class="tl"><b>Sa Tagalog:</b> Parang aklatan na malayang nagpapahiram ng libro, pero kung sobra ka nang mag-checkout at magsauli ng higit sa 3 libro sa parehong araw, paulit-ulit sa loob ng isang linggo, hihingan ka nila ng mas malaking deposito &mdash; tuntunin na para lang sa aklatang iyon, hindi sa ibang aklatan sa kabilang bayan na may ibang patakaran.</div>
+        <p>The old rule was like a library saying &ldquo;borrow too often in one week and you must leave a big deposit.&rdquo; The new one doesn&rsquo;t count visits. It only checks whether you are holding more than your deposit can cover, and asks you to top it up.</p>
+        <div class="tl"><b>Sa Tagalog:</b> Ang lumang tuntunin ay parang aklatang nagsasabing &ldquo;kapag madalas kang humiram sa loob ng isang linggo, mag-iwan ka ng malaking deposito.&rdquo; Ang bago ay hindi na binibilang ang dalas mo. Tinitingnan lang kung mas malaki ang hawak mo kaysa sa kayang saluhin ng deposito mo, at ipapadagdag ito sa iyo.</div>
       </div>
 
-      <div class="note"><b>Field note</b>This is exactly the kind of account-rule difference Section 48 warned about &mdash; the chart-reading skills transfer between stocks and futures, this specific restriction does not.</div>
+      <div class="note"><b>Field note</b>Losing the $25,000 barrier makes day trading easier to start, not easier to do well. The risk rules in Section 17 and the small-account math in Section 144 apply exactly as before.</div>
     </section>
       </div>
     </div>
@@ -2959,7 +2965,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
       <div class="section-head"><span class="num">77</span><h2>Regulators &amp; Investor Protections</h2><label class="mark-read"><input type="checkbox" class="progress-check" data-section="regulators"><span>mark read</span></label></div>
       <p class="deck">A different rulebook is watching every market in this notebook &mdash; worth knowing who, and what they actually do.</p>
 
-      <p>In the US, the <b>SEC</b> (Securities and Exchange Commission) regulates stock exchanges, public companies' disclosures, and enforces against fraud and insider trading; <b>FINRA</b> is a self-regulatory body overseeing brokerage firms and their registered representatives, and administers the PDT rule from Section 57. The <b>CFTC</b> (Commodity Futures Trading Commission) regulates futures and most derivatives markets &mdash; meaning CME Bitcoin futures (Section 14) fall under CFTC oversight, not the SEC's; the <b>NFA</b> (National Futures Association) is the CFTC's self-regulatory counterpart to FINRA. Forex (Section 47), being over-the-counter and global, has no single regulator at all &mdash; oversight depends on where your specific broker is licensed, part of why Section 47 flagged broker-dependent quotes as forex's own unique constraint.</p>
+      <p>In the US, the <b>SEC</b> (Securities and Exchange Commission) regulates stock exchanges, public companies' disclosures, and enforces against fraud and insider trading; <b>FINRA</b> is a self-regulatory body overseeing brokerage firms and their registered representatives, and writes the margin rules for day trading (Section 57). The <b>CFTC</b> (Commodity Futures Trading Commission) regulates futures and most derivatives markets &mdash; meaning CME Bitcoin futures (Section 14) fall under CFTC oversight, not the SEC's; the <b>NFA</b> (National Futures Association) is the CFTC's self-regulatory counterpart to FINRA. Forex (Section 47), being over-the-counter and global, has no single regulator at all &mdash; oversight depends on where your specific broker is licensed, part of why Section 47 flagged broker-dependent quotes as forex's own unique constraint.</p>
 
       <div class="tablewrap">
         <table>
@@ -3600,7 +3606,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
 
       <p><b>Compound interest</b> is interest earned on interest already earned &mdash; not just on the original amount. A return that compounds annually grows faster each year because the base it's calculated on keeps growing too; the classic illustration is that $1,000 growing at 10% annually becomes roughly $1,100 after year one, but by year ten it's not $2,000 (simple 10%-a-year addition) &mdash; it's roughly $2,594, because each year's 10% was calculated on an already-bigger number. Time in the market, not just the return rate, is the multiplier that makes compounding powerful: the same $1,000 at 10% for 30 years grows past $17,000, nearly seven times the 10-year result, from twenty extra years alone.</p>
 
-      <p>The <b>Rule of 72</b> is a quick mental-math shortcut: divide 72 by the annual return percentage to estimate how many years it takes to double. At 8% annual return, money roughly doubles every 9 years (72&divide;8); at 12%, every 6 years. This cuts both ways &mdash; the same math applied to Section 89's inflation rate estimates how fast purchasing power halves instead of how fast money doubles: at 6% inflation, the real value of uninvested cash roughly halves every 12 years (72&divide;6). Compounding is also exactly why Section 86's trading costs and Section 21's expectancy matter more over a trading career than any single quarter suggests &mdash; a small, steady edge (or a small, steady leak) compounds into something very large given enough time.</p>
+      <p>The <b>Rule of 72</b> is a quick mental-math shortcut: divide 72 by the annual return percentage to estimate how many years it takes to double. At 8% annual return, money roughly doubles every 9 years (72&divide;8); at 12%, every 6 years. This cuts both ways &mdash; the same math applied to Section 89's inflation rate estimates how fast purchasing power halves instead of how fast money doubles: at 6% inflation, the real value of uninvested cash roughly halves every 12 years (72&divide;6). Compounding is also exactly why Section 85's trading costs and Section 21's expectancy matter more over a trading career than any single quarter suggests &mdash; a small, steady edge (or a small, steady leak) compounds into something very large given enough time.</p>
 
       <figure>
         <svg viewBox="0 0 640 240" role="img" aria-label="Two growth curves starting from the same point: a straight line representing simple, non-compounding growth, and a curve representing compound growth that starts similarly but pulls dramatically ahead over time.">
@@ -3624,7 +3630,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
 
       <div class="note pro-tip"><b>Pro Tip</b>Use the Rule of 72 as a gut-check on any advertised return, in either direction: an investment promising to "10x in 2 years" implies roughly 72&divide;2 = 36% needed just to double once, let alone ten times over &mdash; a useful, instant reality check before believing a pitch.</div>
 
-      <div class="note"><b>Field note</b>This is the multi-year version of Section 86's trading costs and Section 21's expectancy &mdash; a tiny, steady edge (or a tiny, steady leak) looks negligible on any single trade and enormous once compounded across a whole career.</div>
+      <div class="note"><b>Field note</b>This is the multi-year version of Section 85's trading costs and Section 21's expectancy &mdash; a tiny, steady edge (or a tiny, steady leak) looks negligible on any single trade and enormous once compounded across a whole career.</div>
     </section>
       </div>
     </div>
@@ -4746,7 +4752,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
           <thead><tr><th>Acronym</th><th>Stands For</th></tr></thead>
           <tbody>
             <tr><td class="mono">FOMO</td><td>Fear Of Missing Out</td></tr>
-            <tr><td class="mono">PDT</td><td>Pattern Day Trader</td></tr>
+            <tr><td class="mono">PDT</td><td>Pattern Day Trader (label retired by FINRA in 2026)</td></tr>
           </tbody>
         </table>
       </div>
@@ -4862,7 +4868,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
 [ ] skipping the journal (Section 26) &mdash; repeating a mistake because it was never written down<br>
 [ ] overleveraging because the deposit required looked small (Sections 18, 90) &mdash; leverage multiplies the loss the same way it multiplies the gain<br>
 [ ] chasing a move that already happened (Section 16) &mdash; FOMO entries with no plan<br>
-[ ] overfitting a backtest until it "can't lose" (Section 87) &mdash; an edge that only exists on historical noise<br>
+[ ] overfitting a backtest until it "can't lose" (Section 86) &mdash; an edge that only exists on historical noise<br>
 [ ] treating demo confidence as live-ready without sizing down first (Section 58) &mdash; real money adds a variable no demo simulates
       </div>
 
@@ -5497,7 +5503,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
 
       <p>Be realistic about growth. Even a good month of 2% compounds slowly: $1,000 at 2% per month becomes about $1,268 after a year. Most of the early growth of a small account comes from <b>adding money</b>, not trading returns (compare Section 94). The honest use of a small account is as tuition and practice: learn execution, test your plan with real emotions on the line (Section 58), and build a track record in R-multiples (Section 116) instead of dollars. Dollar P/L is noise at this size; process is the signal.</p>
 
-      <p>Practical tools: fractional shares, micro and mini contracts (for example, CME&rsquo;s Micro Bitcoin futures at one-tenth of a bitcoin), and forex micro lots all let you size correctly. Mind account rules &mdash; the pattern day trader rule (Section 57) may limit frequent day trading in a margin account under $25,000, and details can change, so check your broker&rsquo;s current rules. Avoid paying for tips, signals and &ldquo;funded account&rdquo; shortcuts that promise to turn little into a lot (Sections 55, 122). Keep risk per trade small, and let the skill, not the size, grow first.</p>
+      <p>Practical tools: fractional shares, micro and mini contracts (for example, CME&rsquo;s Micro Bitcoin futures at one-tenth of a bitcoin), and forex micro lots all let you size correctly. Mind account rules: the old $25,000 pattern day trader minimum was replaced in 2026, but some brokers may apply it until October 2027, so check yours (Section 57). Avoid paying for tips, signals and &ldquo;funded account&rdquo; shortcuts that promise to turn little into a lot (Sections 55, 122). Keep risk per trade small, and let the skill, not the size, grow first.</p>
 
       <div class="tablewrap"><table><thead><tr><th>Start</th><th>Monthly return</th><th>After 12 months (no deposits)</th></tr></thead><tbody>
 <tr><td class="mono">$1,000</td><td class="mono">2%</td><td class="mono">&asymp; $1,268</td></tr>
@@ -5584,7 +5590,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
 
       <p><b>Settlement</b> is the official delivery of shares to the buyer and cash to the seller after a trade. US stocks moved from a two-business-day cycle (T+2) to <b>T+1</b> &mdash; the next business day &mdash; in May 2024. Futures work differently: gains and losses are marked to market and settled daily (Section 14). Crypto on an exchange usually shows balances instantly, but only because the exchange keeps its own ledger; on-chain settlement happens when coins actually move (Section 81).</p>
 
-      <p>In a <b>cash account</b> you trade only with settled funds, which prevents borrowing but can limit rapid re-use of the same money: selling a stock and immediately buying another can use proceeds that haven&rsquo;t settled yet, and brokers may restrict an account that does this repeatedly (rules and names vary, so read your broker&rsquo;s). A <b>margin account</b> lets you borrow against your holdings. Under US Regulation T you can generally borrow up to 50% of a purchase, and brokers require a minimum maintenance level after (at least 25% under FINRA rules, and often higher). Fall below it and you face a margin call (Section 66) &mdash; and a margin account is also what makes the pattern day trader rule (Section 57) apply.</p>
+      <p>In a <b>cash account</b> you trade only with settled funds, which prevents borrowing but can limit rapid re-use of the same money: selling a stock and immediately buying another can use proceeds that haven&rsquo;t settled yet, and brokers may restrict an account that does this repeatedly (rules and names vary, so read your broker&rsquo;s). A <b>margin account</b> lets you borrow against your holdings. Under US Regulation T you can generally borrow up to 50% of a purchase, and brokers require a minimum maintenance level after (at least 25% under FINRA rules, and often higher). Fall below it and you face a margin call (Section 66) &mdash; and day trading in a margin account brings the intraday margin rules (Section 57).</p>
 
       <p>What to do with this: if you are new, a cash account is a built-in guard against leverage (Section 18); know which of your funds are settled before you re-deploy them; leave a buffer well above maintenance if you use margin; and remember that short selling (Section 49) requires a margin account. Dates around dividends depend on the settlement cycle too, so check the ex-dividend date rather than assuming (Section 74). Broker rules differ by country, so treat this as the typical US picture.</p>
 
@@ -6852,7 +6858,6 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
         <div><dt>Price Limit / Circuit Breaker</dt><dd>An exchange-mandated pause or range restriction triggered when price moves too far too fast — a mechanic CME futures have that unregulated 24/7 spot crypto exchanges don't.</dd></div>
         <div><dt>Call / Put Option</dt><dd>A call is the right (not obligation) to buy at a set strike price before expiration; a put is the right to sell. Buying a put against a long position is a classic hedge.</dd></div>
         <div><dt>Market Maker</dt><dd>A firm that continuously quotes both a bid and an ask, profiting from the spread rather than betting on direction, and providing the liquidity retail orders trade against.</dd></div>
-        <div><dt>PDT Rule (Pattern Day Trader)</dt><dd>A US rule restricting margin stock accounts under $25,000 to three day-trades per rolling five-business-day period — unique to stocks, no equivalent in futures or forex.</dd></div>
         <div><dt>Pip / Lot</dt><dd>A pip is forex's standard smallest price increment (usually the 4th decimal); a lot is a position-size unit — standard (100,000), mini (10,000), or micro (1,000) units of the base currency.</dd></div>
         <div><dt>Base / Quote Currency</dt><dd>In a pair like EUR/USD, the base (EUR) is what's being bought or sold; the quote (USD) is what it's priced in.</dd></div>
         <div><dt>Carry Trade</dt><dd>Holding a high-interest-rate currency funded by borrowing a low-interest-rate one, earning the rate differential as long as the exchange rate doesn't move against it enough to erase the gain.</dd></div>
@@ -6866,7 +6871,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
         <div><dt>Currency Correlation</dt><dd>The tendency of certain currency pairs (EUR/USD and GBP/USD, for example) to move together, meaning multiple "different" positions can secretly be the same underlying bet.</dd></div>
         <div><dt>Prop Firm / Funded Account</dt><dd>A firm that allocates its own capital to traders who pass a rules-based evaluation, splitting profits in exchange for the trader following strict daily-loss and drawdown limits.</dd></div>
         <div><dt>Slippage</dt><dd>The difference between a trade's expected price and its actual fill price, worst in fast-moving or thin markets where a market order "walks" through several order-book levels.</dd></div>
-        <div><dt>Pattern Day Trader (PDT)</dt><dd>A FINRA rule requiring at least $25,000 equity in a US margin account that executes 4+ day trades within 5 rolling business days — doesn't apply to futures accounts.</dd></div>
+        <div><dt>Pattern Day Trader (PDT)</dt><dd>The former FINRA label for frequent day traders in US margin accounts, who needed $25,000 in equity. Replaced by intraday margin rules on June 4, 2026; brokers have until October 20, 2027 to switch.</dd></div>
         <div><dt>First Notice Date</dt><dd>The date after which a physically-settled commodity futures contract can trigger actual delivery obligations if not closed or rolled — irrelevant to cash-settled contracts like CME Bitcoin futures.</dd></div>
         <div><dt>P/E Ratio</dt><dd>Price-to-earnings ratio — how much investors pay per dollar of a company's profit, a basic fundamental-analysis metric for comparing similar stocks.</dd></div>
         <div><dt>Volume Profile / POC / Value Area</dt><dd>A histogram of volume by price rather than by time. The Point of Control (POC) is the single most-traded price; the Value Area is the range holding roughly 70% of total volume.</dd></div>
@@ -7155,7 +7160,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
       <li><a href="#fxcorrelation"><span class="n mono">54</span> Currency Correlation</a></li>
       <li><a href="#propfirms"><span class="n mono">55</span> Prop Firms</a></li>
       <li><a href="#slippage"><span class="n mono">56</span> Slippage &amp; Execution</a></li>
-      <li><a href="#pdt"><span class="n mono">57</span> PDT Rule</a></li>
+      <li><a href="#pdt"><span class="n mono">57</span> Day Trading Margin Rules</a></li>
       <li><a href="#demotolivepsych"><span class="n mono">58</span> Demo to Live</a></li>
       <li><a href="#commodities"><span class="n mono">59</span> Commodity Futures</a></li>
       <li><a href="#fundamentals"><span class="n mono">60</span> Fundamental Analysis</a></li>
