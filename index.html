@@ -428,15 +428,21 @@
     <div class="page" data-page="9" data-title="CME Gaps">
       <div class="page-inner">
         <section id="gaps">
-      <div class="section-head"><span class="num">08</span><h2>CME Gaps — Specific to Bitcoin Futures</h2><label class="mark-read"><input type="checkbox" class="progress-check" data-section="gaps"><span>mark read</span></label></div>
-      <p class="deck">This one matters directly for the chart you screenshotted: <span class="mono">CME:BTC1!</span> trades on exchange hours. Spot Bitcoin never sleeps.</p>
+      <div class="section-head"><span class="num">08</span><h2>CME Gaps: Before and After 24/7 Trading</h2><label class="mark-read"><input type="checkbox" class="progress-check" data-section="gaps"><span>mark read</span></label></div>
+      <p class="deck">The chart you screenshotted, <span class="mono">CME:BTC1!</span>, used to stop for the weekend. Since May 29, 2026 it doesn&rsquo;t, so new weekend gaps have gone, but the old ones are still on your chart.</p>
 
-      <p>CME Bitcoin futures only trade roughly Sunday 5pm CT through Friday 4pm CT, with a short daily maintenance break. Spot Bitcoin trades 24/7/365 on crypto exchanges. If spot price moves meaningfully over a weekend while CME is closed, the futures chart reopens Sunday evening at wherever spot now sits — leaving a visible empty space on the candlestick chart between Friday's close and Sunday's open. That empty space is the <b>CME gap</b>.</p>
+      <p><b>How the gap formed.</b> CME Bitcoin futures used to close from Friday afternoon to Sunday evening while spot Bitcoin kept trading. If spot moved meanwhile, futures reopened at the new price, leaving an empty space between Friday&rsquo;s close and Sunday&rsquo;s open: the <b>CME gap</b>. Traders watched for price to return and &ldquo;fill&rdquo; it, a popular tendency but never a guarantee.</p>
+
+      <p><b>What changed.</b> CME crypto futures now trade around the clock. The scheduled breaks left are a two-minute daily pause and a two-hour maintenance window on Saturday (2&ndash;4am CT), so price can still jump slightly, but the two-day weekend hole no longer forms. Weekend trades are dated to the next business day.</p>
+
+      <p><b>What to do with old gaps.</b> Gaps from before the change remain in the chart history. Treat an unfilled one as an old price level to check against structure and volume. No new ones of that kind are being created, so don&rsquo;t assume past gap-fill habits carry on.</p>
+
+      <p>Source: <a href="https://www.cmegroup.com/media-room/press-releases/2026/6/01/cme-group-announceslaunchof247cryptocurrencyfuturesandoptionstra" target="_blank" rel="noopener">CME Group on the 24/7 launch</a>.</p>
 
       <div class="simple">
         <div class="lbl">Explain it like I'm 5</div>
-        <p>Imagine a shop (CME) that closes on weekends, but the shop right next door (spot Bitcoin) never closes, ever. If a big sale happens next door over the weekend and the price changes a lot, when the first shop reopens Monday it has to suddenly jump to match — leaving a gap in its own price chart from where it left off Friday.</p>
-        <div class="tl"><b>Sa Tagalog:</b> Isipin mo tindahan (CME) na sarado tuwing weekend, pero yung katabi (spot Bitcoin) bukas talaga 24/7, walang tulog. Kung nagbago ang presyo doon habang sarado yung una, pagbukas nito ulit sa Lunes kailangan nitong tumalon papunta sa bagong presyo — kaya may puwang o "gap" sa chart nila mula noong huling sarado sila.</div>
+        <p>Picture a shop that used to close on weekends next to one that never closed. Each Monday the first shop had to jump to its neighbour&rsquo;s new price, leaving a hole in its chart. Now both stay open on weekends, so new holes like that stop appearing. The old ones are still drawn there.</p>
+        <div class="tl"><b>Sa Tagalog:</b> Dati, sarado ang tindahan (CME) tuwing weekend habang bukas ang katabi (spot Bitcoin), kaya pagbukas ay tumatalon ang presyo at may naiiwang puwang sa chart. Ngayon pareho na silang bukas kahit weekend, kaya wala nang bagong puwang na ganoon. Nandoon pa rin sa chart ang mga luma.</div>
       </div>
 
       <figure>
@@ -464,10 +470,10 @@
           <circle cx="580" cy="122" r="4" fill="var(--bull)"/>
           <text x="500" y="105" text-anchor="middle" class="mono" font-size="10" fill="var(--bull)">gap "fills" back to Fri close</text>
         </svg>
-        <figcaption>Traders mark these gaps and watch for price to retrace and "fill" them — a real statistical tendency, not a guarantee, and not a timed one.</figcaption>
+        <figcaption>How gaps formed before May 29, 2026: spot moved while futures were closed, and price sometimes returned later to fill the space.</figcaption>
       </figure>
 
-      <div class="note"><b>Field note</b>Gap-fill is a tendency traders lean on, not a law of physics. Treat an open gap as a magnet worth marking on your chart — never as a trade signal by itself. Combine it with structure and volume before acting.</div>
+      <div class="note"><b>Field note</b>An old gap is a level worth marking, never a trade signal by itself. Combine it with structure and volume before acting.</div>
     </section>
       </div>
     </div>
@@ -750,7 +756,7 @@
           <circle cx="340" cy="70" r="4" fill="currentColor"/>
           <circle cx="340" cy="90" r="4" fill="var(--accent)"/>
         </svg>
-        <figcaption>BTC1! is always "whoever's in the lead" &mdash; it hands off from one quarterly contract to the next, and that handoff can leave a small, harmless jump on the chart that has nothing to do with a CME weekend gap.</figcaption>
+        <figcaption>BTC1! is always "whoever's in the lead" &mdash; it hands off from one quarterly contract to the next, and that handoff can leave a small, harmless jump on the chart that has nothing to do with a CME gap.</figcaption>
       </figure>
 
       <div class="simple">
@@ -1142,7 +1148,7 @@ FRI  08:30 ET   Non-Farm Payrolls (NFP) ...... HIGH impact<br>
 [ ] draw support/resistance from wicks, not closes<br>
 [ ] does the latest big move have volume behind it, or is it thin?<br>
 [ ] is price sitting inside an obvious range? mark the high and low<br>
-[ ] any open CME gaps on the chart? mark them<br>
+[ ] any old unfilled CME gaps on the chart? mark them<br>
 [ ] is price above or below the MA200 — bullish or bearish regime?<br>
 [ ] bands squeezed tight anywhere, or walking one side?<br>
 [ ] any liquidity resting above/below an obvious equal high or low?<br>
@@ -1307,7 +1313,7 @@ FRI  08:30 ET   Non-Farm Payrolls (NFP) ...... HIGH impact<br>
         <div class="tl"><b>Sa Tagalog:</b> Bukas palagi ang market pero hindi laging maingay. Ang magtrade sa oras na tulog lahat ay parang pagpasok sa walang taong mall &mdash; kaunti lang ang nangyayari at kahit maliit na ingay, lumalaki. Ang magtrade sa oras ng overlap ay parang pagpunta sa mall sa pinakamalaking sale &mdash; mas maraming tunay na galaw na pwedeng basahin.</div>
       </div>
 
-      <div class="note"><b>Field note</b>This connects directly to Section 08's CME gaps &mdash; the quietest stretch of all is the CME weekend closure itself, when only spot crypto is even moving.</div>
+      <div class="note"><b>Field note</b>CME crypto futures now trade through weekends too (Section 08), but an open market isn&rsquo;t a busy one: check volume before trusting a weekend move.</div>
     </section>
       </div>
     </div>
@@ -1378,7 +1384,7 @@ FRI  08:30 ET   Non-Farm Payrolls (NFP) ...... HIGH impact<br>
           <label><input type="radio" name="q4" value="d"> The candle must be a doji</label>
         </div>
         <div class="quiz-q" data-answer="b">
-          <p class="qtext">5. A CME Bitcoin futures gap appears mainly because:</p>
+          <p class="qtext">5. Before May 2026, a CME Bitcoin futures weekend gap appeared mainly because:</p>
           <label><input type="radio" name="q5" value="a"> The exchange made a data error</label>
           <label><input type="radio" name="q5" value="b"> Spot Bitcoin kept moving while CME futures were closed for the weekend</label>
           <label><input type="radio" name="q5" value="c"> The contract expired</label>
@@ -1823,7 +1829,7 @@ FRI  08:30 ET   Non-Farm Payrolls (NFP) ...... HIGH impact<br>
       <div class="section-head"><span class="num">42</span><h2>CME Price Limits &amp; Circuit Breakers</h2><label class="mark-read"><input type="checkbox" class="progress-check" data-section="limits"><span>mark read</span></label></div>
       <p class="deck">Unlike spot crypto, CME Bitcoin futures can hit a wall mid-move &mdash; a built-in speed bump spot markets don't have.</p>
 
-      <p>CME futures markets carry exchange-mandated <b>price limits</b>: if price moves too far too fast from a reference level, trading can be temporarily restricted to a narrower range or paused outright, giving the market a cooling-off period before resuming. Spot crypto exchanges have no equivalent &mdash; they can move without limit straight through a panic, 24/7. The practical implication: in a genuinely extreme event, a stop-loss sitting in the futures market could fail to fill at the expected price if a limit triggers, or your position could simply be stuck until trading resumes.</p>
+      <p>CME futures markets carry exchange-mandated <b>price limits</b>: if price moves too far too fast, trading can be restricted to a range or paused. For CME crypto futures the limits are dynamic: the allowed range is recalculated from the highs and lows of the previous 60 minutes, so it moves with the market. Spot crypto exchanges don&rsquo;t share a common rule like this. The practical implication: in a genuinely extreme event, a stop-loss sitting in the futures market could fail to fill at the expected price if a limit triggers, or your position could simply be stuck until trading resumes.</p>
 
       <div class="simple">
         <div class="lbl">Explain it like I'm 5</div>
@@ -1998,7 +2004,7 @@ FRI  08:30 ET   Non-Farm Payrolls (NFP) ...... HIGH impact<br>
         <table>
           <thead><tr><th></th><th>CME Futures (BTC1!)</th><th>Stocks</th><th>Forex</th></tr></thead>
           <tbody>
-            <tr><td>Hours</td><td class="mono">Nearly 24hr, closed weekends</td><td class="mono">9:30&ndash;4:00 ET + extended</td><td class="mono">~24hr, Sun 5pm&ndash;Fri 5pm ET</td></tr>
+            <tr><td>Hours</td><td class="mono">Nearly 24hr weekdays; CME crypto 24/7</td><td class="mono">9:30&ndash;4:00 ET + extended</td><td class="mono">~24hr, Sun 5pm&ndash;Fri 5pm ET</td></tr>
             <tr><td>Venue</td><td>Centralized exchange (CME)</td><td>Centralized exchange</td><td>Over-the-counter, no exchange</td></tr>
             <tr><td>Unique constraint</td><td>Price limits (Section 42)</td><td>Day-trading margin rules (Section 57)</td><td>Broker-dependent quotes/spreads</td></tr>
             <tr><td>US tax treatment</td><td>Section 1256, 60/40</td><td>Standard capital gains</td><td>Varies (often Section 988 or 1256 election)</td></tr>
@@ -2243,7 +2249,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
       <div class="section-head"><span class="num">56</span><h2>Slippage &amp; Execution Quality</h2><label class="mark-read"><input type="checkbox" class="progress-check" data-section="slippage"><span>mark read</span></label></div>
       <p class="deck">The price you see on the screen and the price you actually get filled at are not always the same number.</p>
 
-      <p><b>Slippage</b> is the gap between the expected price of a trade and the price it actually executes at. It shows up most in fast-moving or thin markets &mdash; a market order during a news spike (Section 23) or a CME gap open (Section 08) can fill several points worse than the last quoted price, because the order "walks" through several levels of the order book (Section 20) before it's fully filled. Limit orders avoid price slippage but risk not filling at all. Expect wider effective costs around scheduled high-impact events, and size positions knowing a stop might fill worse than its exact drawn price in extreme conditions &mdash; the same concern behind Section 42's price limits.</p>
+      <p><b>Slippage</b> is the gap between the expected price of a trade and the price it actually executes at. It shows up most in fast-moving or thin markets &mdash; a market order during a news spike (Section 23) or a gap at the open (Section 134) can fill several points worse than the last quoted price, because the order "walks" through several levels of the order book (Section 20) before it's fully filled. Limit orders avoid price slippage but risk not filling at all. Expect wider effective costs around scheduled high-impact events, and size positions knowing a stop might fill worse than its exact drawn price in extreme conditions &mdash; the same concern behind Section 42's price limits.</p>
 
       <figure>
         <svg viewBox="0 0 640 200" role="img" aria-label="An order book depth ladder where a large market order eats through several ask price levels, with the average fill price landing worse than the best available price." >
@@ -2525,7 +2531,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
 [ ] economic calendar checked for today/this week (Sections 23, 53)<br>
 [ ] higher timeframe bias confirmed (Section 13)<br>
 [ ] correlated markets &amp; risk sentiment scanned (Sections 22, 50, 54)<br>
-[ ] any open CME gap or unusual overnight move? (Section 08)<br>
+[ ] any nearby old CME gap or unusual overnight move? (Section 08)<br>
 [ ] trading plan rules re-read once, before the first trade (Section 25)
       </div>
 
@@ -4893,7 +4899,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
 
       <p>A <b>fair value gap (FVG)</b>, also called an <b>imbalance</b>, is a three-candle footprint. Take any three consecutive candles. If the <i>low of candle 3</i> sits above the <i>high of candle 1</i>, the big middle candle moved so quickly that no candle&rsquo;s range overlaps that slice of prices &mdash; a <b>bullish FVG</b>. The mirror (candle 3&rsquo;s high below candle 1&rsquo;s low) is a <b>bearish FVG</b>. The idea is that one side was so dominant in that move that trading in the gap was thin or one-sided, so price sometimes returns to &ldquo;rebalance&rdquo; it.</p>
 
-      <p>This is not the same as the CME gap from Section 08 or an overnight stock gap. Those are holes between sessions on the chart; an FVG forms <i>inside</i> a continuous market, and the candles around it still touch. How you use it: mark the zone between candle 1&rsquo;s high and candle 3&rsquo;s low, then watch what happens if price pulls back into it. A reaction there &mdash; wicks rejecting, a hold at the zone&rsquo;s midpoint &mdash; is the reason to pay attention. A clean close through the entire gap means that zone has failed.</p>
+      <p>This is not the same as the old CME gap from Section 08 or an overnight stock gap. Those are holes between sessions on the chart; an FVG forms <i>inside</i> a continuous market, and the candles around it still touch. How you use it: mark the zone between candle 1&rsquo;s high and candle 3&rsquo;s low, then watch what happens if price pulls back into it. A reaction there &mdash; wicks rejecting, a hold at the zone&rsquo;s midpoint &mdash; is the reason to pay attention. A clean close through the entire gap means that zone has failed.</p>
 
       <p>Be honest about the evidence: the &ldquo;gaps always fill&rdquo; claim is repeated far more often than it is tested. Plenty of gaps never get revisited, and in strong trends price may leave a dozen behind. Treat an FVG as a <b>zone of interest</b>, not a prediction. It is strongest when it lines up with structure (Section 04), a higher-timeframe level (Section 13), or an impulsive move that broke a swing high or low &mdash; the confluence stack from Section 30. Your stop still goes beyond the invalidation point, not &ldquo;just past the gap.&rdquo;</p>
 
@@ -5178,7 +5184,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
       <div class="section-head"><span class="num">134</span><h2>Stock Gaps: Gap-and-Go vs. Gap Fill</h2><label class="mark-read"><input type="checkbox" class="progress-check" data-section="stockgaps"><span>mark read</span></label></div>
       <p class="deck">Stocks don&rsquo;t trade overnight in the regular session, so news piles up and the next open can jump well above or below the last close. What happens next depends on why it gapped.</p>
 
-      <p>A <b>gap</b> is a space on the chart between one session&rsquo;s close and the next session&rsquo;s open where no regular-hours trading occurred. Earnings (Section 91), guidance, analyst changes, deals and macro news (Section 23) are the usual causes; pre-market trading (Section 65) shows the early tell. This is different from the CME weekend gap in Section 08 and from the three-candle imbalance in Section 125: the gap here is a real hole between sessions.</p>
+      <p>A <b>gap</b> is a space on the chart between one session&rsquo;s close and the next session&rsquo;s open where no regular-hours trading occurred. Earnings (Section 91), guidance, analyst changes, deals and macro news (Section 23) are the usual causes; pre-market trading (Section 65) shows the early tell. This is different from the old CME weekend gap in Section 08 and from the three-candle imbalance in Section 125: the gap here is a real hole between sessions.</p>
 
       <p>Traders sort gaps by the story behind them. A <b>gap-and-go</b> happens when a real catalyst, strong relative volume (Section 07) and buyers who keep absorbing supply let price hold above the gap and extend. A <b>gap fill</b> happens when the news is minor or already priced in and the opening spike fades back toward the prior close. Older terminology also separates <i>breakaway</i> gaps (out of a base), <i>runaway</i> gaps (mid-trend continuation) and <i>exhaustion</i> gaps (late-trend blow-offs), but you can only name those in hindsight.</p>
 
@@ -5621,7 +5627,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
 
       <p>Details that trip people up: the rule can apply across <b>accounts</b>, including buying in an IRA after selling in a taxable account, and the loss in that case may not be recoverable at all; it also reaches options on the same stock and, in general, spouses&rsquo; accounts. &ldquo;Substantially identical&rdquo; is a judgment call: two ETFs tracking the same index from different issuers are a common debate, which is why many harvesters swap into something similar but not identical. Automatic dividend reinvestment can also create an accidental repurchase.</p>
 
-      <p>Scope varies: futures taxed as Section 1256 contracts (Section 38) are marked to market and generally sit outside the wash sale rule; the rule&rsquo;s application to crypto has historically been unclear because it&rsquo;s treated as property, and the law has been a subject of proposed changes, so verify current rules. Active traders should track disallowed losses carefully: a high-frequency trader can accumulate many deferred losses that pile up at year end. This is general US education, not tax advice; rules differ by country, and a tax professional can confirm how it applies to you.</p>
+      <p>Scope varies: futures taxed as Section 1256 contracts (Section 38) are marked to market and generally sit outside the wash sale rule; the rule&rsquo;s application to crypto has historically been unclear because it&rsquo;s treated as property, and bills to apply it to crypto were still pending in Congress in 2026, so verify current rules. Active traders should track disallowed losses carefully: a high-frequency trader can accumulate many deferred losses that pile up at year end. This is general US education, not tax advice; rules differ by country, and a tax professional can confirm how it applies to you.</p>
 
       <div class="tablewrap"><table><thead><tr><th>Illustrative day</th><th>Event</th><th>Result</th></tr></thead><tbody>
 <tr><td class="mono">Day 0</td><td>Sell stock at a $500 loss</td><td>Loss claimed, unless a wash sale is triggered</td></tr>
@@ -6490,7 +6496,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
       <div class="section-head"><span class="num">178</span><h2>Reading SEC Filings: 10-K, 10-Q, 8-K &amp; Form 4</h2><label class="mark-read"><input type="checkbox" class="progress-check" data-section="secfilings"><span>mark read</span></label></div>
       <p class="deck">The company&rsquo;s own legal filings are free, official and more reliable than any headline or tweet. A few forms tell you most of what you need.</p>
 
-      <p>US public companies file with the SEC, and anyone can read the documents free on the SEC&rsquo;s EDGAR database. The core ones: the <b>10-K</b> (annual report, audited, with the business description, <i>risk factors</i>, management&rsquo;s discussion and full financial statements); the <b>10-Q</b> (quarterly, unaudited); and the <b>8-K</b> (current report for material events, such as earnings releases, executive changes, deals and bankruptcies, generally filed within four business days). The financial statements behind them are covered in Sections 91, 92 and 137.</p>
+      <p>US public companies file with the SEC, and anyone can read the documents free on the SEC&rsquo;s EDGAR database. The core ones: the <b>10-K</b> (annual report, audited, with the business description, <i>risk factors</i>, management&rsquo;s discussion and full financial statements); the <b>10-Q</b> (quarterly, unaudited; in May 2026 the SEC proposed letting companies report half-yearly instead, not adopted as of October 2026); and the <b>8-K</b> (current report for material events, such as earnings releases, executive changes, deals and bankruptcies, generally filed within four business days). The financial statements behind them are covered in Sections 91, 92 and 137.</p>
 
       <p>Ownership filings: <b>Form 4</b> reports trades by company insiders (officers, directors, major holders), generally due within two business days; <b>Schedule 13D/G</b> reports stakes above 5%; and <b>13F</b> filings list the holdings of large institutional managers each quarter, filed up to 45 days after quarter end, so they are <i>stale</i> by the time you read them. IPO documents (the S-1) are covered in Section 51. These filings are where you check claims made by promoters (Section 153): does the company really have those revenues, customers or cash?</p>
 
@@ -6816,7 +6822,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
         <div><dt>Liquidity</dt><dd>Clusters of resting stop-loss and pending orders, often just beyond an obvious swing high/low — a common magnet for price.</dd></div>
         <div><dt>Spring</dt><dd>A brief false breakdown below a trading range that quickly reclaims the range, trapping short sellers before markup.</dd></div>
         <div><dt>Upthrust</dt><dd>The distribution mirror of a spring — a false breakout above a range that fails and reverses down.</dd></div>
-        <div><dt>CME Gap</dt><dd>An empty space on the CME Bitcoin futures chart where price jumped between Friday's close and the next session's open because spot moved while futures were closed.</dd></div>
+        <div><dt>CME Gap</dt><dd>An empty space on the CME Bitcoin futures chart where price jumped between Friday's close and the next session's open because spot moved while futures were closed. New weekend gaps stopped forming when CME crypto futures went 24/7 on May 29, 2026.</dd></div>
         <div><dt>Role Reversal</dt><dd>A broken resistance zone acting as new support on retest, or vice versa.</dd></div>
         <div><dt>R:R (Risk:Reward)</dt><dd>Distance from entry to target, divided by distance from entry to stop — how much you stand to make versus lose.</dd></div>
         <div><dt>MA20 / MA200</dt><dd>Average closing price over the last 20 or 200 candles. MA20 tracks short-term trend; MA200 marks the broader bullish/bearish regime.</dd></div>
@@ -6855,7 +6861,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
         <div><dt>Section 1256 Contract</dt><dd>A US tax category covering regulated futures like CME Bitcoin futures — gains/losses get blanket 60% long-term / 40% short-term treatment and are marked to market at year-end, regardless of actual holding period.</dd></div>
         <div><dt>Open Interest</dt><dd>The total number of outstanding (not yet closed) futures contracts — a running balance, unlike volume, that rises with fresh positioning and falls as positions close.</dd></div>
         <div><dt>Contango / Backwardation</dt><dd>Contango is futures trading above spot price; backwardation is futures trading below it. The gap (the basis) shrinks to zero as a contract nears expiration.</dd></div>
-        <div><dt>Price Limit / Circuit Breaker</dt><dd>An exchange-mandated pause or range restriction triggered when price moves too far too fast — a mechanic CME futures have that unregulated 24/7 spot crypto exchanges don't.</dd></div>
+        <div><dt>Price Limit / Circuit Breaker</dt><dd>An exchange-mandated pause or range restriction triggered when price moves too far too fast — CME futures apply it as an exchange rule; spot crypto exchanges share no common one.</dd></div>
         <div><dt>Call / Put Option</dt><dd>A call is the right (not obligation) to buy at a set strike price before expiration; a put is the right to sell. Buying a put against a long position is a classic hedge.</dd></div>
         <div><dt>Market Maker</dt><dd>A firm that continuously quotes both a bid and an ask, profiting from the spread rather than betting on direction, and providing the liquidity retail orders trade against.</dd></div>
         <div><dt>Pip / Lot</dt><dd>A pip is forex's standard smallest price increment (usually the 4th decimal); a lot is a position-size unit — standard (100,000), mini (10,000), or micro (1,000) units of the base currency.</dd></div>
@@ -7111,7 +7117,7 @@ FRI  8:30am ET   Flash PMI (Manufacturing &amp; Services) ... MEDIUM impact<br>
       <li><a href="#liquidity"><span class="n mono">05</span> Liquidity &amp; Stop Hunts</a></li>
       <li><a href="#chartpatterns"><span class="n mono">06</span> Chart Patterns</a></li>
       <li><a href="#volume"><span class="n mono">07</span> Reading Volume</a></li>
-      <li><a href="#gaps"><span class="n mono">08</span> CME Gaps</a></li>
+      <li><a href="#gaps"><span class="n mono">08</span> CME Gaps &amp; 24/7 Trading</a></li>
       <li><a href="#wyckoff"><span class="n mono">09</span> Accumulation</a></li>
       <li><a href="#mas"><span class="n mono">10</span> Moving Averages &amp; Bands</a></li>
       <li><a href="#fibonacci"><span class="n mono">11</span> Fibonacci</a></li>
